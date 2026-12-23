@@ -7,9 +7,8 @@ const emojiSets = [
   ['💙', '💚', '💛', '💜', '❤️'],
 ];
 
-const leftEl = document.getElementById('emojiLeft');
-const rightEl = document.getElementById('emojiRight');
-const textEl = document.getElementById('text');
+const leftEls = document.querySelectorAll('.emoji[data-side="left"]');
+const rightEls = document.querySelectorAll('.emoji[data-side="right"]');
 const helloEl = document.getElementById('hello');
 
 let leftIndex = 0;
@@ -26,8 +25,8 @@ function setEmoji(el, index) {
 function changeBoth() {
   leftIndex = (leftIndex + 1) % emojiSets.length;
   rightIndex = (rightIndex + 1) % emojiSets.length;
-  setEmoji(leftEl, leftIndex);
-  setEmoji(rightEl, rightIndex);
+  leftEls.forEach((el) => setEmoji(el, leftIndex));
+  rightEls.forEach((el) => setEmoji(el, rightIndex));
 }
 
 helloEl.addEventListener('click', changeBoth);

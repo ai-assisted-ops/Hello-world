@@ -13,12 +13,28 @@
 </head>
 <body>
   <main class="stage">
-    <h1 class="hello" id="hello">
-      <span class="emoji" id="emojiLeft">🌟</span>
-      <span class="text" id="text">Hello World</span>
-      <span class="emoji" id="emojiRight">🌟</span>
-    </h1>
-    <p class="hint">Click the emojis to change them ✨</p>
+    <div class="hello-group" id="hello">
+      <h1 class="hello">
+        <span class="emoji" data-side="left">🌟</span>
+        <span class="text" id="text">Hello World</span>
+        <span class="emoji" data-side="right">🌟</span>
+      </h1>
+      <p class="hello">
+        <span class="emoji" data-side="left">🌟</span>
+        <span class="text">Bonjour le monde</span>
+        <span class="emoji" data-side="right">🌟</span>
+      </p>
+      <p class="hello">
+        <span class="emoji" data-side="left">🌟</span>
+        <span class="text">Ahoj svet</span>
+        <span class="emoji" data-side="right">🌟</span>
+      </p>
+    </div>
+    <div class="hint-group">
+      <p class="hint">Click the emojis to change them ✨</p>
+      <p class="hint">Cliquez sur les emojis pour les changer ✨</p>
+      <p class="hint">Kliknite na emotikony pre ich zmenu ✨</p>
+    </div>
   </main>
 
   <script src="app.js"></script>
